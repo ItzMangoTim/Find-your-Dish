@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8f6"><meta name="description" content="Find Your Dish ช่วยสุ่มเมนูอาหาร พร้อมวัตถุดิบ วิธีทำ และข้อมูลโภชนาการ">
+<title>Find Your Dish — วันนี้กินอะไรดี?</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">✳</span><span>Find Your <b>Dish</b></span></a><span class="top-note">A little inspiration for every meal</span></header>
+<main class="container">
+<section class="hero"><div class="eyebrow"><span></span> YOUR DAILY FOOD COMPANION</div><h1>วันนี้กินอะไรดี<span>?</span></h1><p>ไม่ต้องคิดนาน ให้เราช่วยค้นหาเมนูที่ใช่สำหรับคุณ</p></section>
+<section class="picker card">
+  <div class="section-head"><div><div class="eyebrow">01 / CHOOSE A CATEGORY</div><h2>อยากกินอะไรเป็นพิเศษไหม</h2></div><span class="count"><b id="pool-count">40</b> เมนู</span></div>
+  <div class="chips" id="categories"></div>
+  <div class="random-area"><div class="sparkle">✳</div><div><h3>ปล่อยให้โชคชะตาเลือกมื้ออาหาร</h3><p>กดปุ่มด้านล่างเพื่อสุ่มเมนูจากหมวดที่คุณเลือก</p></div><button class="primary" id="randomize"><span>⤨</span> สุ่มเมนูให้ฉัน</button></div>
+</section>
+<section class="result-section">
+<div class="section-head result-heading"><div><div class="eyebrow">02 / YOUR DISH</div><h2>เมนูที่แนะนำ</h2></div></div>
+<div id="empty" class="empty card"><div class="empty-icon">🍽️</div><h3>พร้อมค้นพบเมนูใหม่หรือยัง?</h3><p>เลือกหมวดอาหาร แล้วกด “สุ่มเมนูให้ฉัน”</p></div>
+<article id="result" class="dish-card card">
+ <div class="dish-banner"><div class="dish-emoji" id="dish-emoji">🍳</div><div class="dish-banner-label"><span class="tag" id="dish-category"></span><span id="dish-time"></span></div></div>
+ <div class="dish-content"><div class="dish-title-row"><div><h2 id="dish-name"></h2><p id="description"></p></div><button class="icon-button" id="randomize-again" title="สุ่มอีกครั้ง">⤨</button></div>
+ <div class="nutrition"><div><strong id="calories">—</strong><span>พลังงาน kcal</span></div><div><strong id="protein">—</strong><span>โปรตีน</span></div><div><strong id="carbs">—</strong><span>คาร์บ</span></div><div><strong id="fat">—</strong><span>ไขมัน</span></div></div>
+ <div class="tabs"><button class="tab active" data-tab="ingredients">วัตถุดิบ</button><button class="tab" data-tab="steps">วิธีทำ</button><button class="tab" data-tab="benefit">ประโยชน์</button></div>
+ <div class="tab-panel" id="panel-ingredients"><h3>สิ่งที่ต้องเตรียม</h3><ul id="ingredients" class="ingredient-list"></ul></div>
+ <div class="tab-panel" id="panel-steps" hidden><h3>ขั้นตอนการทำ</h3><ol id="steps" class="step-list"></ol></div>
+ <div class="tab-panel" id="panel-benefit" hidden><h3>ประโยชน์และคุณค่า</h3><p id="benefit" class="benefit"></p></div>
+ <p class="nutrition-note">* ข้อมูลโภชนาการเป็นค่าประมาณต่อหนึ่งจาน อาจเปลี่ยนแปลงตามปริมาณวัตถุดิบและวิธีปรุง</p>
+ </div>
+</article>
+</section>
+<section id="history-wrap" class="history-section" hidden><div class="section-head"><div><div class="eyebrow">03 / RECENT PICKS</div><h2>เมนูที่สุ่มล่าสุด</h2></div></div><div id="history" class="history-list"></div></section>
+<footer><div class="brand"><span class="brand-icon">✳</span><span>Find Your <b>Dish</b></span></div><p>ค้นพบเมนูที่ใช่ในทุกวัน · Made for better meal decisions</p></footer>
+</main><script src="app.js"></script></body></html>
